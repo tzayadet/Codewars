@@ -1,42 +1,49 @@
-<p align="center"><a href="docs/index.html"><img src="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/ctf-arena.png?v=embroidered" alt="Bandera morada y radar de la serie CTF Arena" width="100%"></a></p>
+<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/ctf-arena.png?v=embroidered" alt="Bandera y radar de CTF Arena" width="100%"></p>
 
-<h1 align="center">Codewars</h1>
+# Codewars
 
-<p align="center">
-  <a href="docs/index.html"><img src="https://img.shields.io/badge/Ver-Portada-CCFA59?style=for-the-badge&amp;labelColor=161322" alt="Ver el HTML"></a>
-  <a href="https://tzayadet.github.io/CTF/"><img src="https://img.shields.io/badge/Serie-CTF%20Arena-BE9BFC?style=for-the-badge&amp;labelColor=161322" alt="CTF Arena"></a>
-</p>
+Reuní cinco ejercicios de Python y una consulta SQL. Incluí pruebas para las soluciones de Python.
 
-Reuní cinco ejercicios de Python y una consulta SQL. Incluí pruebas para comprobar las soluciones de Python.
+[Ver la portada](docs/index.html) · [CTF Arena](https://tzayadet.github.io/CTF/)
 
-## Ejercicios
+## Python kata
 
-| Práctica | Objetivo | Archivo |
-| --- | --- | --- |
-| Even or Odd | Devuelve `Even` o `Odd` según la paridad del número. | [Ver](even_or_odd.py) |
-| Hello, Name or World! | Saluda usando el nombre proporcionado. Si está vacío, devuelve `Hello, World!`. | [Ver](hello_name_or_world.py) |
-| Make Upper Case | Convierte el texto a mayúsculas. | [Ver](make_upper_case.py) |
-| Multiply | Devuelve el producto de dos valores. | [Ver](multiply.py) |
-| Quarter of the year | Devuelve el trimestre correspondiente a un mes entre 1 y 12. | [Ver](quarter_of_the_year.py) |
-| Simple WHERE and ORDER BY | Devuelve las personas mayores de 50 años, de mayor a menor edad. | [Ver](sql_simple_where_order_by.sql) |
+| Kata | Solution |
+|---|---|
+| Even or Odd | [even_or_odd.py](even_or_odd.py) |
+| Hello, Name or World! | [hello_name_or_world.py](hello_name_or_world.py) |
+| Make Upper Case | [make_upper_case.py](make_upper_case.py) |
+| Multiply | [multiply.py](multiply.py) |
+| Quarter of the year | [quarter_of_the_year.py](quarter_of_the_year.py) |
 
-## Pasos
+## SQL kata
 
-1. Leo el enunciado e identifico el valor de retorno.
-2. Escribo la solución y compruebo casos representativos.
-3. Ejecuto las pruebas de Python desde la raíz del repositorio.
+- [Simple WHERE and ORDER BY](sql_simple_where_order_by.sql)
 
-**Herramientas.** Python, unittest y un entorno SQL con la tabla `people`.
+SQL queries must be executed in a compatible database engine and against the schema required by the challenge. The repository contains the solutions, not the original database.
+
+## Run and test
+
+**Requirements:** Python 3.12 or a compatible version.
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-## Código
+## What this repository is for
 
-```sql
-SELECT *
-FROM people
-WHERE age > 50
-ORDER BY age DESC;
-```
+Problem solving, syntax practice, basic data structures and algorithmic reasoning. These are learning solutions and may change as exercises are reviewed.
+
+## Technology
+
+- Python
+- SQL
+- unittest
+
+## Showcase
+
+The showcase source is available in `docs/`. It is a catalogue of source files, not an online code runner. GitHub Pages activation and the `ENABLE_PAGES=true` Actions variable are required before public deployment.
+
+## License
+
+See [LICENSE](LICENSE).
